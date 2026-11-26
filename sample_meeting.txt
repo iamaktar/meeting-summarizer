@@ -1,0 +1,6 @@
+﻿[00:00] Priya: Good morning everyone. Let's review the Q4 AI product launch timeline.
+[00:18] Arjun: The backend API is 90% complete, but we still need load testing before December 10.
+[00:42] Priya: Agreed. Let's officially lock the launch date for December 15. Arjun, can you finish load testing by December 8?
+[01:05] Arjun: Yes, I will complete load testing and share the latency report by December 8.
+[01:22] Sneha: On the marketing side, we approved a ,000 budget for launch campaigns. I will finalize the demo video by December 11.
+[01:48] Priya: Great. One open question—who is handling customer support onboarding after launch? Let's decide that in Friday's sync.
