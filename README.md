@@ -2,6 +2,8 @@
 
 A full-stack AI Engineering application that transcribes meeting recordings, extracts strictly typed structured summaries using Pydantic, and enables semantic Q&A across past meetings via Retrieval-Augmented Generation (RAG).
 
+![AI Meeting Summarizer Demo](assets/demo.png)
+
 ---
 
 ## ✨ Key Features
@@ -14,7 +16,7 @@ A full-stack AI Engineering application that transcribes meeting recordings, ext
   - Key Decisions
   - Action Items (Task, Owner, Deadline)
   - Follow-Up Questions
-- **Long-Context Handling:** Automatically applies map-reduce chunking for long transcripts (>12,000 words).
+- **Long-Context Handling:** Automatically applies map-reduce chunking for long transcripts (over 12,000 words).
 - **Persistent RAG Chat:** Indexes meeting chunks into a lightweight, pure-NumPy local vector store with cosine similarity search and source citations.
 - **One-Click Exports:** Download structured meeting notes as Markdown (`.md`) or JSON (`.json`).
 
@@ -22,8 +24,8 @@ A full-stack AI Engineering application that transcribes meeting recordings, ext
 
 ## 🛠️ Tech Stack
 
-- **Backend:** FastAPI, Uvicorn, Pydantic
-- **Frontend:** Streamlit
+- **Frontend:** Streamlit (runs standalone on Streamlit Community Cloud)
+- **Backend API:** FastAPI, Uvicorn, Pydantic
 - **AI / LLM:** Google GenAI SDK (`gemini-3.5-flash-lite`, `gemini-embedding-001`)
 - **Vector Search:** Custom Persistent NumPy Cosine Similarity Store
 
@@ -33,8 +35,10 @@ A full-stack AI Engineering application that transcribes meeting recordings, ext
 
 ```text
 Meeting_summarizer/
+├── assets/
+│   └── demo.png          # Application UI screenshot
 ├── backend/
-│   └── main.py           # FastAPI endpoints (/process-meeting, /chat, /meetings)
+│   └── main.py           # FastAPI REST endpoints (/process-meeting, /chat, /meetings)
 ├── core/
 │   ├── config.py         # Environment & Gemini client configuration
 │   ├── schemas.py        # Pydantic models for structured outputs & API responses
